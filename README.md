@@ -1,6 +1,9 @@
 <img width="483" height="156" alt="Screenshot 2026-11-27 140717" src="https://github.com/user-attachments/assets/081b4b1c-9767-4bf1-894a-ae85fe02bf9f" />
+<div align="center">
 <img width="414" height="127" alt="Screenshot 2026-11-27 140755" src="https://github.com/user-attachments/assets/4158806d-0389-4266-a67c-b2f1ed8cdc4d" />
+<div align="center">
 <img width="372" height="96" alt="Screenshot 2026-11-27 140743" src="https://github.com/user-attachments/assets/965375b7-8c5d-4059-a079-237189b1d701" />
+<div align="center">
 <img width="510" height="207" alt="Screenshot 2026-11-27 140729" src="https://github.com/user-attachments/assets/19a42a71-75c8-4ce4-9d71-81fbeba83135" />
 <div align="center">
 
