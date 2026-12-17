@@ -14,6 +14,18 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img width="414" alt="DynamicNotch preview 1" src="https://github.com/user-attachments/assets/4158806d-0389-4266-a67c-b2f1ed8cdc4d" />
+  <br />
+  <img width="372" alt="DynamicNotch preview 2" src="https://github.com/user-attachments/assets/965375b7-8c5d-4059-a079-237189b1d701" />
+  <br />
+  <img width="510" alt="DynamicNotch preview 3" src="https://github.com/user-attachments/assets/19a42a71-75c8-4ce4-9d71-81fbeba83135" />
+</p>
+
+---
+
 ## Features
 
 - **MacBook Notch & Floating Capsule Styles** — Switch anytime between **MacBook Notch Style** (flush with the top screen edge using smooth cubic Bézier ears) and **Floating Capsule Style** (rounded floating pill), animated with 60 FPS spring physics.
